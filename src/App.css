@@ -1,0 +1,46 @@
+/* App layout — all component styles moved to Mantine + Tailwind */
+.app-layout {
+  min-height: 100vh;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.favorites-header {
+  position: sticky;
+  top: 0.5rem;
+  z-index: 10;
+  padding: 1rem 1.5rem;
+  margin: 0 0 2rem 0;
+  border-radius: 20px;
+  background: rgba(36, 36, 36, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.2);
+}
+
+@media (prefers-color-scheme: light) {
+  .favorites-header {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  }
+}
+
+.app-main {
+  padding-top: 0;
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.app-main-content {
+  flex: 1;
+  min-width: 0;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
